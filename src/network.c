@@ -156,7 +156,7 @@ int net_send_char(int y, int x, char ch) {
   }
 
   logd("sending: s %d %d %c\n", y, x, ch);
-  // DON"T TRUST FPRINTF!!! It has failed me!
+  // DON'T TRUST FPRINTF!!! It has failed me!
   // fprintf(sockstream, "s %d %d %c\n", y, x, ch);
 
   return 0;
